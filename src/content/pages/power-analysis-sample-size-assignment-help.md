@@ -37,7 +37,7 @@ Most dissertation committees expect **a priori power analysis** (calculated *bef
 
 ## How to Run a Power Analysis (G*Power, Step by Step)
 
-Base SPSS doesn't include a general-purpose sample-size calculator. The standard tool is **G*Power**, a free companion program used alongside SPSS.
+Recent versions of SPSS have a Power Analysis menu for the common tests, and our [SPSS sample size calculator](/spss-sample-size-calculator/) gives you a number in your browser. The standard free tool that covers every test is **G*Power**, a companion program used alongside SPSS.
 
 1. Open G*Power and select the **Test family** matching your planned analysis (e.g. t-tests, F-tests, χ² tests).
 2. Select the specific **Statistical test**.

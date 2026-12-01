@@ -1,0 +1,464 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+
+const title = 'SPSS Sample Size Calculator';
+const description =
+  'Free SPSS sample size calculator for t-tests, ANOVA, correlation, regression, chi-square and surveys, plus the SPSS Power Analysis steps.';
+
+// One list drives both the visible FAQ and the FAQPage JSON-LD, so the two always match.
+const faqs = [
+  {
+    q: 'How do I calculate sample size in SPSS?',
+    a: 'Go to Analyze > Power Analysis, choose your test family (Means, Correlations, Proportions or Regression) and then the test. Set Estimate to Sample size, enter your significance level, power and effect size, and click OK. If your version has no Power Analysis menu, use the calculator on this page or G*Power.',
+  },
+  {
+    q: 'Does SPSS have a sample size calculator?',
+    a: 'Recent versions of IBM SPSS Statistics have a Power Analysis menu under Analyze, which IBM lists as part of Base Edition. It covers t tests, one-way ANOVA, binomial proportions, Pearson, Spearman and partial correlations, and linear regression. It does not list a chi-square test, so use G*Power or this calculator for that.',
+  },
+  {
+    q: 'What power should I use for sample size?',
+    a: 'Use .80 unless your department says otherwise. It means a 4 in 5 chance of detecting a real effect of the size you entered. Clinical and high-stakes studies often use .90. Pair it with alpha = .05 for most student research.',
+  },
+  {
+    q: 'Is a sample of 30 enough?',
+    a: 'Only for large effects. The rule of 30 is not a power calculation. With 30 people per group, an independent-samples t test reaches 80% power only for an effect of about d = 0.74. For a medium effect (d = 0.5) you need 64 per group.',
+  },
+  {
+    q: 'What if I cannot recruit the sample size I calculated?',
+    a: 'Report the shortfall honestly. State the sample you achieved, the power it gives for your expected effect size, or the smallest effect it could detect, and put this in your limitations section. Do not hide the gap.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const field =
+  'mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 shadow-sm focus:border-blue-600 focus:outline-none focus:ring-1 focus:ring-blue-600';
+const label = 'block text-sm font-medium text-slate-700';
+const preset =
+  'preset rounded border border-slate-300 bg-white px-2 py-1 text-xs font-medium text-slate-700 hover:border-blue-600 hover:text-blue-700';
+---
+
+<PageLayout title={title} description={description} h1="SPSS Sample Size Calculator" pathway="Power Analysis and Sample Size">
+  <p>
+    This free SPSS sample size calculator tells you how many participants you need for a t-test, ANOVA, correlation, multiple regression,
+    chi-square test or survey. It uses the same exact power calculations as G*Power, so you can take the number straight into your
+    proposal. It is built by the team at <a href="/">SPSSassignment.help</a>, who help students plan and run SPSS analyses.
+  </p>
+
+  <div class="not-prose my-8 rounded-lg border border-slate-200 bg-slate-50 p-5 sm:p-6" id="calculator">
+    <h2 class="text-xl font-bold text-slate-900">Sample size calculator</h2>
+
+    <div class="mt-4">
+      <label for="test" class={label}>What are you planning to test?</label>
+      <select id="test" class={field}>
+        <option value="indep">Compare two groups (independent-samples t test)</option>
+        <option value="paired">Before and after, or one sample (paired / one-sample t test)</option>
+        <option value="anova">Compare three or more groups (one-way ANOVA)</option>
+        <option value="corr">Relationship between two variables (Pearson correlation)</option>
+        <option value="reg">Predict an outcome (multiple regression)</option>
+        <option value="chi">Categorical association (chi-square test)</option>
+        <option value="survey">Survey: estimate a percentage (Cochran)</option>
+      </select>
+    </div>
+
+    <div class="mt-5 grid gap-4 sm:grid-cols-2" id="fields">
+      <!-- Effect sizes -->
+      <div data-for="indep paired">
+        <label for="d" class={label}>Effect size: Cohen's d</label>
+        <input id="d" type="number" step="0.01" min="0.05" max="3" value="0.5" class={field} />
+        <div class="mt-2 flex gap-2" data-target="d">
+          <button type="button" class={preset} data-v="0.2">Small 0.2</button>
+          <button type="button" class={preset} data-v="0.5">Medium 0.5</button>
+          <button type="button" class={preset} data-v="0.8">Large 0.8</button>
+        </div>
+      </div>
+      <div data-for="anova">
+        <label for="f" class={label}>Effect size: Cohen's f</label>
+        <input id="f" type="number" step="0.01" min="0.05" max="1" value="0.25" class={field} />
+        <div class="mt-2 flex gap-2" data-target="f">
+          <button type="button" class={preset} data-v="0.1">Small 0.10</button>
+          <button type="button" class={preset} data-v="0.25">Medium 0.25</button>
+          <button type="button" class={preset} data-v="0.4">Large 0.40</button>
+        </div>
+      </div>
+      <div data-for="corr">
+        <label for="r" class={label}>Expected correlation (r)</label>
+        <input id="r" type="number" step="0.01" min="0.05" max="0.95" value="0.3" class={field} />
+        <div class="mt-2 flex gap-2" data-target="r">
+          <button type="button" class={preset} data-v="0.1">Small 0.1</button>
+          <button type="button" class={preset} data-v="0.3">Medium 0.3</button>
+          <button type="button" class={preset} data-v="0.5">Large 0.5</button>
+        </div>
+      </div>
+      <div data-for="reg">
+        <label for="f2" class={label}>Effect size: Cohen's f²</label>
+        <input id="f2" type="number" step="0.01" min="0.01" max="1" value="0.15" class={field} />
+        <div class="mt-2 flex gap-2" data-target="f2">
+          <button type="button" class={preset} data-v="0.02">Small 0.02</button>
+          <button type="button" class={preset} data-v="0.15">Medium 0.15</button>
+          <button type="button" class={preset} data-v="0.35">Large 0.35</button>
+        </div>
+      </div>
+      <div data-for="chi">
+        <label for="w" class={label}>Effect size: Cohen's w</label>
+        <input id="w" type="number" step="0.01" min="0.05" max="1" value="0.3" class={field} />
+        <div class="mt-2 flex gap-2" data-target="w">
+          <button type="button" class={preset} data-v="0.1">Small 0.1</button>
+          <button type="button" class={preset} data-v="0.3">Medium 0.3</button>
+          <button type="button" class={preset} data-v="0.5">Large 0.5</button>
+        </div>
+      </div>
+
+      <!-- Design inputs -->
+      <div data-for="anova">
+        <label for="k" class={label}>Number of groups</label>
+        <input id="k" type="number" step="1" min="2" max="20" value="3" class={field} />
+      </div>
+      <div data-for="reg">
+        <label for="u" class={label}>Number of predictors</label>
+        <input id="u" type="number" step="1" min="1" max="30" value="5" class={field} />
+      </div>
+      <div data-for="chi">
+        <label for="df" class={label}>Degrees of freedom</label>
+        <input id="df" type="number" step="1" min="1" max="30" value="1" class={field} />
+        <p class="mt-1 text-xs text-slate-500">2×2 table = 1. Larger table: (rows − 1) × (columns − 1).</p>
+      </div>
+
+      <!-- Power-based settings -->
+      <div data-for="indep paired anova corr reg chi">
+        <label for="alpha" class={label}>Significance level (alpha)</label>
+        <select id="alpha" class={field}>
+          <option value="0.05" selected>.05</option>
+          <option value="0.01">.01</option>
+          <option value="0.1">.10</option>
+        </select>
+      </div>
+      <div data-for="indep paired anova corr reg chi">
+        <label for="power" class={label}>Power</label>
+        <select id="power" class={field}>
+          <option value="0.8" selected>.80</option>
+          <option value="0.9">.90</option>
+          <option value="0.95">.95</option>
+        </select>
+      </div>
+
+      <!-- Survey settings -->
+      <div data-for="survey">
+        <label for="confidence" class={label}>Confidence level</label>
+        <select id="confidence" class={field}>
+          <option value="0.95" selected>95%</option>
+          <option value="0.9">90%</option>
+          <option value="0.99">99%</option>
+        </select>
+      </div>
+      <div data-for="survey">
+        <label for="margin" class={label}>Margin of error (±%)</label>
+        <input id="margin" type="number" step="0.5" min="1" max="20" value="5" class={field} />
+      </div>
+      <div data-for="survey">
+        <label for="proportion" class={label}>Expected percentage (%)</label>
+        <input id="proportion" type="number" step="1" min="1" max="99" value="50" class={field} />
+        <p class="mt-1 text-xs text-slate-500">Use 50 if you are unsure. It gives the largest, safest sample.</p>
+      </div>
+      <div data-for="survey">
+        <label for="population" class={label}>Population size (optional)</label>
+        <input id="population" type="number" step="1" min="2" placeholder="Leave blank if large or unknown" class={field} />
+      </div>
+
+      <!-- Shared -->
+      <div>
+        <label for="dropout" class={label}>Expected dropout (%)</label>
+        <input id="dropout" type="number" step="1" min="0" max="60" value="0" class={field} />
+      </div>
+    </div>
+
+    <p id="error" class="mt-4 hidden rounded-md bg-red-50 p-3 text-sm text-red-700" role="alert"></p>
+
+    <div id="result" class="mt-6 hidden rounded-lg border border-blue-200 bg-white p-5" aria-live="polite">
+      <p class="text-sm font-medium text-slate-500" id="result-label">Required sample size</p>
+      <p class="mt-1 text-4xl font-bold text-blue-700" id="result-main"></p>
+      <p class="mt-1 text-sm text-slate-600" id="result-detail"></p>
+      <p class="mt-4 text-sm font-medium text-slate-700">Sentence for your methods section</p>
+      <p class="mt-1 rounded-md bg-slate-50 p-3 text-sm text-slate-800" id="result-sentence"></p>
+      <button type="button" id="copy" class="mt-3 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:border-blue-600 hover:text-blue-700">
+        Copy sentence
+      </button>
+    </div>
+
+    <p class="mt-4 text-xs text-slate-500">
+      Equal group sizes, and two-tailed for t tests and correlation. Power comes from the exact noncentral F and chi-square distributions, the method G*Power uses.
+      Correlation uses the Fisher z approximation and can differ from G*Power by one participant.
+    </p>
+  </div>
+
+  <h2>How to Calculate Sample Size in SPSS</h2>
+  <p>
+    Recent versions of IBM SPSS Statistics have a Power Analysis menu, which <a href="https://www.ibm.com/docs/SSLVMB_sub/statistics_mainhelp_ddita/spss/advanced/idh_power.html" rel="noopener noreferrer">IBM's documentation</a> lists as part of Base Edition. If you cannot find it, your version is older, so use the calculator above or G*Power.
+  </p>
+  <ol>
+    <li>Choose <strong>Analyze &gt; Power Analysis</strong>, then your test family: Means, Correlations, Proportions or Regression. Some IBM help pages call the first one Compare Means.</li>
+    <li>Pick the test, for example Independent-Samples T Test or One-way ANOVA.</li>
+    <li>Set <strong>Estimate</strong> to <strong>Sample size</strong>. The other option, Power, works out power for a sample you already have.</li>
+    <li>Enter your significance level (.05), your target power (.80) and the effect size inputs the dialog asks for.</li>
+    <li>Click <strong>OK</strong> and read the required sample size in the output table.</li>
+  </ol>
+  <p>
+    IBM's list covers t tests, one-way ANOVA, binomial proportions, Pearson, Spearman and partial correlations, and linear regression.
+    It does not list a chi-square test, so use the calculator above or G*Power for that one.
+  </p>
+
+  <h2>What Each Effect Size Input Means</h2>
+  <p>
+    Power analysis needs an expected effect size. Use a value from a similar published study when you can. The conventional benchmarks
+    below are a fallback, and your supervisor may ask you to justify them.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Test</th><th>Effect size</th><th>Small</th><th>Medium</th><th>Large</th><th>SPSS Power Analysis menu</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Independent or paired t test</td><td>Cohen's d</td><td>0.2</td><td>0.5</td><td>0.8</td><td>Means</td></tr>
+      <tr><td>One-way ANOVA</td><td>Cohen's f</td><td>0.10</td><td>0.25</td><td>0.40</td><td>Means</td></tr>
+      <tr><td>Pearson correlation</td><td>r</td><td>0.1</td><td>0.3</td><td>0.5</td><td>Correlations</td></tr>
+      <tr><td>Multiple regression</td><td>Cohen's f²</td><td>0.02</td><td>0.15</td><td>0.35</td><td>Regression</td></tr>
+      <tr><td>Chi-square test</td><td>Cohen's w</td><td>0.1</td><td>0.3</td><td>0.5</td><td>Not listed; use G*Power</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Each test has its own page on this site with the full steps, such as the <a href="/independent-samples-t-test-assignment-help/">independent-samples t test</a> and <a href="/one-way-anova-assignment-help/">one-way ANOVA</a> guides.
+  </p>
+
+  <h2>Worked Examples</h2>
+  <ul>
+    <li><strong>Two groups, medium effect.</strong> Independent-samples t test, d = 0.5, alpha = .05, power = .80: <strong>64 per group</strong> (128 in total). With 10% dropout, recruit 72 per group (144 in total).</li>
+    <li><strong>Correlation.</strong> r = .30, alpha = .05, power = .80: <strong>85 participants</strong> with the Fisher z method. G*Power's exact method gives 84.</li>
+    <li><strong>Regression.</strong> Five predictors, f² = 0.15, alpha = .05, power = .80: <strong>92 participants</strong>.</li>
+    <li><strong>Three groups.</strong> One-way ANOVA, f = 0.25, alpha = .05, power = .80: <strong>53 per group</strong> (159 in total).</li>
+    <li><strong>Survey.</strong> 95% confidence, ±5% margin of error, expected percentage 50%: <strong>385 respondents</strong>.</li>
+  </ul>
+
+  <h2>Survey Sample Size: Cochran's Formula</h2>
+  <p>
+    A survey that estimates a percentage needs enough responses for a narrow margin of error, not enough for a hypothesis test. Cochran's formula is:
+  </p>
+  <p><strong>n = z² × p × (1 − p) ÷ e²</strong></p>
+  <p>
+    Here z is 1.96 for 95% confidence, p is the expected proportion and e is the margin of error. With p = 0.5 and e = 0.05, n is 385.
+    If your population is small and known, apply the finite population correction: <strong>n = n₀ ÷ (1 + (n₀ − 1) ÷ N)</strong>. For a population of 1,000 the 385 falls to 278.
+  </p>
+  <p>
+    If you will also test hypotheses on the survey data, choose the power-based option above instead. The <a href="/sampling-methods-sample-size/">sampling methods guide</a> explains how sampling and sample size fit together.
+  </p>
+
+  <h2>How to Report Your Sample Size in Chapter 3</h2>
+  <p>
+    The calculator writes a ready-to-edit sentence under each result. A typical version reads: "A power analysis for an independent-samples t test
+    (two-tailed, α = .05, power = .80, Cohen's d = 0.50) indicated that 64 participants per group were required." State where your effect size came from.
+    The <a href="/dissertation-chapter-3-statistical-plan-help/">Chapter 3 statistical plan guide</a> shows where this sentence sits in a proposal, and the <a href="/power-analysis-sample-size-assignment-help/">power analysis guide</a> explains alpha, power and effect size in more depth.
+  </p>
+
+  <h2>What This Calculator Does Not Cover</h2>
+  <p>
+    It handles two-tailed tests with equal group sizes. It does not cover repeated-measures designs, logistic regression, mediation, multilevel models
+    or structural equation models. Those need G*Power or simulation, and a wrong sample size can sink a proposal.
+    If your design is more complex, <a href="/get-started/">get SPSS assignment help</a> and we will calculate and justify it for you.
+  </p>
+
+  <h2>Frequently Asked Questions</h2>
+  {faqs.map((f) => (
+    <>
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </>
+  ))}
+
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</PageLayout>
+
+<script>
+  import { nIndependentT, nPairedT, nOneWayAnova, nRegression, nChiSquare, nCorrelation, nSurvey, withAttrition } from '../lib/sampleSize.js';
+
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const testEl = $('test');
+  const resultBox = document.getElementById('result') as HTMLElement;
+  const errorBox = document.getElementById('error') as HTMLElement;
+
+  const num = (id: string) => parseFloat($(id).value);
+  const fmt2 = (n: number) => n.toFixed(2);
+  const fmtP = (n: number) => n.toFixed(2).replace(/^0/, ''); // .05, .80
+  const plural = (n: number, word: string) => `${n.toLocaleString('en-GB')} ${word}${n === 1 ? '' : 's'}`;
+
+  function showFields() {
+    const t = testEl.value;
+    document.querySelectorAll<HTMLElement>('[data-for]').forEach((el) => {
+      el.classList.toggle('hidden', !el.dataset.for!.split(' ').includes(t));
+    });
+    calculate();
+  }
+
+  function fail(message: string) {
+    resultBox.classList.add('hidden');
+    errorBox.textContent = message;
+    errorBox.classList.remove('hidden');
+  }
+
+  function inRange(id: string, lo: number, hi: number, name: string): string | null {
+    const v = num(id);
+    return Number.isFinite(v) && v >= lo && v <= hi ? null : `${name} must be between ${lo} and ${hi}.`;
+  }
+
+  function calculate() {
+    const t = testEl.value;
+    const dropout = Math.min(Math.max(num('dropout') || 0, 0), 60) / 100;
+    const alpha = num('alpha');
+    const power = num('power');
+    const base = `α = ${fmtP(alpha)}, power = ${fmtP(power)}`;
+    const settings = `two-tailed, ${base}`; // t tests and correlation
+    let problem: string | null = null;
+    let main = '';
+    let detail = '';
+    let sentence = '';
+    let perGroupDesign = false;
+    let result: { perGroup?: number; total: number } | null = null;
+
+    if (t === 'indep') {
+      problem = inRange('d', 0.05, 3, "Cohen's d");
+      if (!problem) {
+        const d = num('d');
+        result = nIndependentT({ d, alpha, power });
+        if (result) {
+          perGroupDesign = true;
+          const n = withAttrition(result.perGroup!, dropout);
+          main = `${plural(n, 'participant')} per group`;
+          detail = `${(n * 2).toLocaleString('en-GB')} in total${dropout ? `, including ${Math.round(dropout * 100)}% dropout (${result.perGroup} per group without dropout)` : ''}.`;
+          sentence = `A power analysis for an independent-samples t test (${settings}, Cohen's d = ${fmt2(d)}) indicated that ${result.perGroup} participants per group (${result.total} in total) were required.`;
+        }
+      }
+    } else if (t === 'paired') {
+      problem = inRange('d', 0.05, 3, "Cohen's d");
+      if (!problem) {
+        const d = num('d');
+        result = nPairedT({ d, alpha, power });
+        if (result) {
+          main = plural(withAttrition(result.total, dropout), 'participant');
+          detail = dropout ? `Including ${Math.round(dropout * 100)}% dropout (${result.total} without dropout).` : 'Applies to a paired-samples or one-sample t test.';
+          sentence = `A power analysis for a paired-samples t test (${settings}, Cohen's d = ${fmt2(d)}) indicated that ${result.total} participants were required.`;
+        }
+      }
+    } else if (t === 'anova') {
+      problem = inRange('f', 0.05, 1, "Cohen's f") || inRange('k', 2, 20, 'Number of groups');
+      if (!problem) {
+        const f = num('f');
+        const k = Math.round(num('k'));
+        result = nOneWayAnova({ f, k, alpha, power });
+        if (result) {
+          perGroupDesign = true;
+          const n = withAttrition(result.perGroup!, dropout);
+          main = `${plural(n, 'participant')} per group`;
+          detail = `${(n * k).toLocaleString('en-GB')} in total across ${k} groups${dropout ? `, including ${Math.round(dropout * 100)}% dropout (${result.perGroup} per group without dropout)` : ''}.`;
+          sentence = `A power analysis for a one-way ANOVA with ${k} groups (${base}, Cohen's f = ${fmt2(f)}) indicated that ${result.perGroup} participants per group (${result.total} in total) were required.`;
+        }
+      }
+    } else if (t === 'corr') {
+      problem = inRange('r', 0.05, 0.95, 'The correlation');
+      if (!problem) {
+        const r = Math.abs(num('r'));
+        result = nCorrelation({ r, alpha, power });
+        main = plural(withAttrition(result.total, dropout), 'participant');
+        detail = dropout ? `Including ${Math.round(dropout * 100)}% dropout (${result.total} without dropout).` : 'Fisher z approximation. G*Power\'s exact method can give one fewer.';
+        sentence = `A power analysis for a Pearson correlation (${settings}, r = ${fmtP(r)}) indicated that ${result.total} participants were required.`;
+      }
+    } else if (t === 'reg') {
+      problem = inRange('f2', 0.01, 1, "Cohen's f²") || inRange('u', 1, 30, 'Number of predictors');
+      if (!problem) {
+        const f2 = num('f2');
+        const u = Math.round(num('u'));
+        result = nRegression({ f2, u, alpha, power });
+        if (result) {
+          main = plural(withAttrition(result.total, dropout), 'participant');
+          detail = `For the overall regression test with ${u} predictor${u === 1 ? '' : 's'}${dropout ? `, including ${Math.round(dropout * 100)}% dropout (${result.total} without dropout)` : ''}.`;
+          sentence = `A power analysis for a multiple regression with ${u} predictor${u === 1 ? '' : 's'} (${base}, Cohen's f² = ${fmt2(f2)}) indicated that ${result.total} participants were required.`;
+        }
+      }
+    } else if (t === 'chi') {
+      problem = inRange('w', 0.05, 1, "Cohen's w") || inRange('df', 1, 30, 'Degrees of freedom');
+      if (!problem) {
+        const w = num('w');
+        const df = Math.round(num('df'));
+        result = nChiSquare({ w, df, alpha, power });
+        if (result) {
+          main = plural(withAttrition(result.total, dropout), 'participant');
+          detail = dropout ? `Including ${Math.round(dropout * 100)}% dropout (${result.total} without dropout).` : `Chi-square test with ${df} degree${df === 1 ? '' : 's'} of freedom.`;
+          sentence = `A power analysis for a chi-square test (${base}, df = ${df}, Cohen's w = ${fmt2(w)}) indicated that ${result.total} participants were required.`;
+        }
+      }
+    } else {
+      problem = inRange('margin', 1, 20, 'Margin of error') || inRange('proportion', 1, 99, 'Expected percentage');
+      const pop = $('population').value.trim();
+      if (!problem && pop !== '' && !(parseFloat(pop) >= 2)) problem = 'Population size must be 2 or more, or left blank.';
+      if (!problem) {
+        const confidence = num('confidence');
+        const margin = num('margin') / 100;
+        const proportion = num('proportion') / 100;
+        const population = pop === '' ? null : Math.round(parseFloat(pop));
+        const s = nSurvey({ confidence, margin, proportion, population });
+        result = { total: s.total };
+        const n = withAttrition(s.total, dropout);
+        main = plural(n, 'respondent');
+        detail = population
+          ? `With the finite population correction for ${population.toLocaleString('en-GB')} people (${s.uncorrected.toLocaleString('en-GB')} for a very large population)${dropout ? `, including ${Math.round(dropout * 100)}% non-response` : ''}.`
+          : `For a large or unknown population${dropout ? `, including ${Math.round(dropout * 100)}% non-response (${s.total} without it)` : ''}.`;
+        sentence = `Using Cochran's formula for a ${Math.round(confidence * 100)}% confidence level, a margin of error of ±${num('margin')}% and an expected proportion of ${proportion.toFixed(2)}${population ? `, with a finite population correction for N = ${population.toLocaleString('en-GB')}` : ''}, a sample of ${s.total} respondents was required.`;
+      }
+    }
+
+    if (problem) return fail(problem);
+    if (!result) return fail('No sample size up to 200,000 reaches that power. Try a larger effect size.');
+
+    if (dropout) {
+      const adj = perGroupDesign ? withAttrition(result.perGroup!, dropout) : withAttrition(result.total, dropout);
+      sentence += ` Allowing for ${Math.round(dropout * 100)}% dropout, the target was ${adj}${perGroupDesign ? ' per group' : ''}.`;
+    }
+    errorBox.classList.add('hidden');
+    document.getElementById('result-main')!.textContent = main;
+    document.getElementById('result-detail')!.textContent = detail;
+    document.getElementById('result-sentence')!.textContent = sentence;
+    resultBox.classList.remove('hidden');
+  }
+
+  document.querySelectorAll<HTMLElement>('#calculator input, #calculator select').forEach((el) => {
+    el.addEventListener('input', calculate);
+    el.addEventListener('change', calculate);
+  });
+  testEl.addEventListener('change', showFields);
+
+  document.querySelectorAll<HTMLButtonElement>('.preset').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = (btn.parentElement as HTMLElement).dataset.target!;
+      $(target).value = btn.dataset.v!;
+      calculate();
+    });
+  });
+
+  const copyBtn = document.getElementById('copy') as HTMLButtonElement;
+  copyBtn.addEventListener('click', async () => {
+    const text = document.getElementById('result-sentence')!.textContent || '';
+    try {
+      await navigator.clipboard.writeText(text);
+      copyBtn.textContent = 'Copied';
+    } catch {
+      copyBtn.textContent = 'Select the sentence and copy it';
+    }
+    setTimeout(() => (copyBtn.textContent = 'Copy sentence'), 2000);
+  });
+
+  showFields();
+</script>
