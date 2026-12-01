@@ -28,13 +28,13 @@ The dominant DNP scholarly project design: measuring whether a specific practice
 
 ### Epidemiological and Survey-Based Studies
 
-Prevalence and risk-factor research identifies which patient characteristics or exposures are associated with a health outcome, often using retrospective or cross-sectional data. Population-level versions of these designs are covered in [SPSS for public health and epidemiology](/spss-for-public-health-epidemiology/).
+Prevalence and risk-factor research identifies which patient characteristics or exposures are associated with a health outcome, often using retrospective or cross-sectional data.
 
 ## The Tests Nursing and Healthcare Assignments Use Most
 
-- **Chi-square**, for outcome association (e.g. intervention received vs complication occurred). See [Chi-Square Test Assignment Help](/chi-square-test-assignment-help/)
-- **Binary logistic regression**, for risk-factor analysis. Odds ratios are the standard reporting currency in clinical literature. See [Binary Logistic Regression Assignment Help](/binary-logistic-regression-assignment-help/)
-- **T-tests and ANOVA**, for comparing outcome measures between groups or before/after an intervention. See [Independent Samples T-Test Assignment Help](/independent-samples-t-test-assignment-help/)
+- **Chi-square**, for outcome association (e.g. intervention received vs complication occurred)
+- **Binary logistic regression**, for risk-factor analysis. Odds ratios are the standard reporting currency in clinical literature
+- **T-tests and ANOVA**, for comparing outcome measures between groups or before/after an intervention
 - **Power analysis**, for justifying a clinical sample size, often constrained by the size of an available patient population. See [Power Analysis and Sample Size Help](/power-analysis-sample-size-assignment-help/)
 
 ## DNP Scholarly Project vs PhD Nursing Dissertation
@@ -61,4 +61,4 @@ It's a common and accepted limitation for quality-improvement and DNP work, but 
 **Do I need special SPSS modules for survival analysis or epidemiological work?**
 Base SPSS Statistics includes the Survival module for Kaplan-Meier and Cox regression. Most standard university licenses include it, but it's worth confirming with your department.
 
-Not sure which test your nursing or healthcare study actually needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get SPSS assignment help](/get-started/) directly.
+Not sure which test your nursing or healthcare study actually needs? Send us your research question and data type, and we will confirm the right test before any analysis starts.
