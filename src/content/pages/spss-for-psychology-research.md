@@ -20,11 +20,11 @@ Psychology research leans on a specific cluster of designs and tests more than m
 
 ### Experimental Designs With Repeated Measures
 
-Cognitive and clinical psychology studies frequently measure the same participants across multiple conditions or timepoints. This is the design that drives demand for repeated measures ANOVA specifically, beyond the simpler between-subjects one-way ANOVA.
+Cognitive and clinical psychology studies frequently measure the same participants across multiple conditions or timepoints. This is the design that drives demand for [repeated measures ANOVA](/repeated-measures-anova-assignment-help/) specifically, beyond the simpler between-subjects one-way ANOVA. If you are planning an experiment, work out how many participants you need with the [SPSS sample size calculator](/spss-sample-size-calculator/) before you recruit.
 
 ### Correlational Survey Designs
 
-Social and personality psychology rely heavily on questionnaire-based correlational designs, connecting variables like personality traits, attitudes, or behaviours without manipulating anything experimentally.
+Social and personality psychology rely heavily on questionnaire-based correlational designs, connecting variables like personality traits, attitudes, or behaviours without manipulating anything experimentally. They are usually analysed with [Pearson correlation](/pearson-correlation-assignment-help/) or [multiple linear regression](/multiple-linear-regression-assignment-help/).
 
 ### Scale Development and Validation Studies
 
@@ -32,14 +32,14 @@ An extremely common project type across all psychology subfields: developing a n
 
 ## The Tests Psychology Assignments Use Most
 
-- The **ANOVA family**, especially repeated measures designs. See [One-Way ANOVA Assignment Help](/one-way-anova-assignment-help/) for the foundational version
+- The **ANOVA family**, especially repeated measures designs. See [Repeated Measures ANOVA Assignment Help](/repeated-measures-anova-assignment-help/), or [One-Way ANOVA Assignment Help](/one-way-anova-assignment-help/) for the foundational version
 - **Factor analysis**, for scale development. See [Factor Analysis (EFA) Assignment Help](/factor-analysis-efa-assignment-help/)
 - **Reliability analysis**, paired directly with factor analysis in scale work. See [Cronbach's Alpha Assignment Help](/reliability-analysis-cronbachs-alpha-assignment-help/)
 - **Mediation and moderation analysis**, common in social and personality psychology for testing psychological mechanisms. See [Moderation and Mediation Assignment Help](/process-macro-moderation-mediation-assignment-help/)
 
 ## Why APA Format Matters More in Psychology Than Almost Anywhere Else
 
-APA format isn't just "a" citation style here. The American Psychological Association's Publication Manual originated the statistical-reporting conventions this entire site already uses, from the exact statistical-sentence format to table formatting rules. That's why psychology instructors and reviewers tend to hold students to this standard most exactingly of any field.
+APA format isn't just "a" citation style here. The American Psychological Association's Publication Manual originated the statistical-reporting conventions this entire site already uses, from the exact statistical-sentence format to table formatting rules. That's why psychology instructors and reviewers tend to hold students to this standard most exactingly of any field. See [reporting SPSS output in APA format](/reporting-spss-output-apa-format/) for the exact templates.
 
 ## Before You Run Anything: Does Your Study Need Ethics Approval?
 
@@ -50,10 +50,10 @@ Psychology research involving human participants routinely requires IRB or ethic
 ## Frequently Asked Questions About SPSS for Psychology Research
 
 **Do I need a specific SPSS version for psychology coursework?**
-Most universities provide student access to a current SPSS Statistics version through their IT department. Specific psychology-focused modules, like SPSS Amos for structural equation modelling, may need separate licensing; it's worth confirming with your department.
+Most universities provide student access to a current SPSS Statistics version through their IT department. Specific psychology-focused modules, like [SPSS Amos for structural equation modelling](/structural-equation-modelling-amos-assignment-help/), may need separate licensing; it's worth confirming with your department.
 
 **What's the most common test in an intro psychology statistics course?**
-Typically the independent samples t-test and one-way ANOVA, since intro courses focus on comparing group means before introducing correlational and multivariate methods.
+Typically the [independent samples t-test](/independent-samples-t-test-assignment-help/) and [one-way ANOVA](/one-way-anova-assignment-help/), since intro courses focus on comparing group means before introducing correlational and multivariate methods.
 
 **My psychology dissertation involves a new scale I'm developing: where do I start?**
 Start with [factor analysis](/factor-analysis-efa-assignment-help/) to establish which items group into which factors, then run [reliability analysis](/reliability-analysis-cronbachs-alpha-assignment-help/) on each resulting factor.

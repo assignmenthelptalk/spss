@@ -46,6 +46,6 @@ If you only have two related measurements, use the paired samples t-test instead
 
 ## Repeated Measures ANOVA vs One-Way ANOVA: Understanding the Difference
 
-Repeated measures ANOVA compares the *same* subjects across three or more time points or conditions. One-way ANOVA compares three or more *different, independent* groups. Treating repeated measurements as if they were independent groups (running a one-way ANOVA on repeated data) ignores the correlation between measurements from the same person and gives an incorrect result.
+Repeated measures ANOVA compares the *same* subjects across three or more time points or conditions. One-way ANOVA compares three or more *different, independent* groups. Treating repeated measurements as if they were independent groups (running a one-way ANOVA on repeated data) ignores the correlation between measurements from the same person and gives an incorrect result. Repeated measures designs are everywhere in cognitive and clinical psychology, and our [SPSS for psychology research](/spss-for-psychology-research/) guide covers the designs and tests that field uses most.
 
 Not sure which one your design needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.

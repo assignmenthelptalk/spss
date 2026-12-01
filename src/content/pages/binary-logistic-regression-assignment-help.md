@@ -36,7 +36,7 @@ Your outcome variable must be coded **0/1**: SPSS treats the higher-coded value 
 
 ### Odds Ratios: Reading Exp(B)
 
-**Exp(B)** is the odds ratio. Above 1 means increased odds of the outcome per 1-unit increase in the predictor; below 1 means decreased odds. An Exp(B) of 1.8 means each 1-unit increase in the predictor is associated with 80% higher odds of the outcome.
+**Exp(B)** is the odds ratio. Above 1 means increased odds of the outcome per 1-unit increase in the predictor; below 1 means decreased odds. An Exp(B) of 1.8 means each 1-unit increase in the predictor is associated with 80% higher odds of the outcome. Odds ratios are the standard measure in case-control research, which is covered in [SPSS for public health and epidemiology](/spss-for-public-health-epidemiology/).
 
 ### Model Fit: Hosmer-Lemeshow and Nagelkerke R²
 

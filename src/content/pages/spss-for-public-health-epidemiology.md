@@ -28,7 +28,7 @@ Studies comparing people who already have an outcome (cases) against those who d
 
 ### Health Survey Data
 
-Cross-sectional studies measuring health behaviours, access, or outcomes in a population sample, typically analysed with chi-square for categorical associations or regression for predictor analysis.
+Cross-sectional studies measuring health behaviours, access, or outcomes in a population sample, typically analysed with chi-square for categorical associations or regression for predictor analysis. Before you collect data, estimate how many participants you need with the [SPSS sample size calculator](/spss-sample-size-calculator/), or read the [power analysis guide](/power-analysis-sample-size-assignment-help/) for the reasoning behind it.
 
 ## The Tests Public Health Assignments Use Most
 
@@ -38,7 +38,7 @@ Cross-sectional studies measuring health behaviours, access, or outcomes in a po
 
 ## Odds Ratios, Relative Risk, and Getting the Right Measure
 
-Epidemiological research reports risk differently depending on the study design. Case-control studies report **odds ratios** (from logistic regression), since true incidence can't be calculated when cases were deliberately oversampled. Cohort studies can report **relative risk** directly, since the full population at risk is followed over time. Confusing which measure your design actually supports, or reporting an odds ratio as if it were a relative risk, is a common and consequential error in public health write-ups.
+Epidemiological research reports risk differently depending on the study design. Case-control studies report **odds ratios** (from [logistic regression](/binary-logistic-regression-assignment-help/)), since true incidence can't be calculated when cases were deliberately oversampled. Cohort studies can report **relative risk** directly, since the full population at risk is followed over time. Confusing which measure your design actually supports, or reporting an odds ratio as if it were a relative risk, is a common and consequential error in public health write-ups.
 
 ## Before You Run Anything: Does Your Study Need Ethics Approval?
 

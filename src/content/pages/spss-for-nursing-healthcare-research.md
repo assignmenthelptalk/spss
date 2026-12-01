@@ -28,7 +28,7 @@ The dominant DNP scholarly project design: measuring whether a specific practice
 
 ### Epidemiological and Survey-Based Studies
 
-Prevalence and risk-factor research identifies which patient characteristics or exposures are associated with a health outcome, often using retrospective or cross-sectional data.
+Prevalence and risk-factor research identifies which patient characteristics or exposures are associated with a health outcome, often using retrospective or cross-sectional data. Population-level versions of these designs are covered in [SPSS for public health and epidemiology](/spss-for-public-health-epidemiology/).
 
 ## The Tests Nursing and Healthcare Assignments Use Most
 
