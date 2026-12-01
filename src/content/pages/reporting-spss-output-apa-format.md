@@ -18,7 +18,7 @@ draft: false
 
 SPSS output tables aren't written for a reader. They're written for you, the analyst. Turning them into an APA-formatted report is a translation step, and it's one most courses and committees grade almost as closely as the analysis itself. A statistically correct test with a badly reported result loses marks just as reliably as the reverse. [SPSSassignment.help](/) supports students with exactly this, every day.
 
-This page covers the general rules that apply across every test. For the exact reporting sentence for your specific test, see the "How to Report … Results in APA Format" section on that test's own page, for example the one on the [Mann-Whitney U test page](/mann-whitney-u-test-assignment-help/). Start from the [SPSS statistical test guide](/spss-statistical-tests-explained/) if you're not sure which one you need.
+This page covers the general rules that apply across every test. For the exact reporting sentence for your specific test, see the "How to Report … Results in APA Format" section on that test's own page, for example the one on the [Mann-Whitney U test page](/mann-whitney-u-test-assignment-help/). Start from the [SPSS statistical test guide](/spss-statistical-tests-explained/) if you're not sure which one you need. Psychology students are held to these rules most strictly, and [SPSS for psychology research](/spss-for-psychology-research/) shows how they apply in that field.
 
 ## General APA Rules for Statistical Reporting
 

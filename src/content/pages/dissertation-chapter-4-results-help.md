@@ -45,7 +45,7 @@ Every statistic you report needs its full inferential sentence: test statistic, 
 - **Regression**: *b* = 0.45, *t*(58) = 3.77, *p* < .001, *R*² = .20
 - **Chi-square**: χ²(1, *N* = 120) = 8.42, *p* = .004, *V* = .26
 
-Every one of these needs the full sentence. See the [SPSS statistical test guide](/spss-statistical-tests-explained/) for the assumption checks and exact SPSS steps behind each.
+Every one of these needs the full sentence. See the [SPSS statistical test guide](/spss-statistical-tests-explained/) for the assumption checks and exact SPSS steps behind each. Psychology programmes mark these conventions most strictly, so [SPSS for psychology research](/spss-for-psychology-research/) is worth a read if that is your field.
 
 ## Reporting Assumption Violations Honestly
 

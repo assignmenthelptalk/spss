@@ -79,7 +79,7 @@ Once your design involves more than one dependent variable, latent constructs, o
 - **Time-to-event data with censoring** → [Survival Analysis (Kaplan-Meier, Cox Regression)](/survival-analysis-assignment-help/)
 - **Data collected sequentially over time** → [Time Series Analysis](/time-series-analysis-assignment-help/)
 - **Synthesising effect sizes across studies** → [Meta-Analysis](/meta-analysis-spss-assignment-help/)
-- **Determining the sample size you need** → [Power Analysis](/power-analysis-sample-size-assignment-help/)
+- **Determining the sample size you need** → [Power Analysis](/power-analysis-sample-size-assignment-help/), or the [SPSS sample size calculator](/spss-sample-size-calculator/)
 - **Nested data (e.g. students within classrooms)** → [Multilevel / Hierarchical Linear Modelling](/multilevel-hierarchical-linear-modelling-assignment-help/)
 
 ## Statistical Test Decision Guide by Research Question
