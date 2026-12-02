@@ -43,7 +43,7 @@ This is the section most Chapter 3 drafts get wrong: research questions listed w
 
 ## A Priori Power Analysis and Sample Size Justification
 
-Committees generally expect **a priori power analysis**: calculated before data collection, not after. This requires four interlocking numbers: your alpha level (conventionally .05), your desired power (conventionally .80), your expected effect size (from prior literature or a conservative default if none exists), and the resulting required sample size. G*Power is the most common companion tool used alongside SPSS for this calculation. See the full [power analysis and sample size guide](/power-analysis-sample-size-assignment-help/) for the step-by-step walkthrough. This section of Chapter 3 is often the single most scrutinised paragraph in a proposal defence.
+Committees generally expect **a priori power analysis**: calculated before data collection, not after. This requires four interlocking numbers: your alpha level (conventionally .05), your desired power (conventionally .80), your expected effect size (from prior literature or a conservative default if none exists), and the resulting required sample size. G*Power is the most common companion tool used alongside SPSS for this calculation. See the full [power analysis and sample size guide](/power-analysis-sample-size-assignment-help/) for the step-by-step walkthrough, or the [SPSS sample size calculator](/spss-sample-size-calculator/) for a first estimate in your browser. This section of Chapter 3 is often the single most scrutinised paragraph in a proposal defence.
 
 ## Validity and Reliability Plan for Your Instruments
 

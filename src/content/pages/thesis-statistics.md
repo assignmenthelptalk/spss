@@ -45,7 +45,7 @@ Your methodology chapter has to commit to the analysis in advance. It should spe
 - An a priori power analysis justifying your target sample size
 - The validity and reliability evidence for any instrument or scale you're using
 
-A Chapter 3 that only says "the data will be analysed using SPSS" is not an analysis plan: name the test for each hypothesis. Power analysis combines four numbers: your alpha level (conventionally .05), your target power (conventionally .80), the effect size you expect, and the sample size that results. Committees generally expect it to be calculated before data collection, not after. See the [Chapter 3 statistical analysis plan guide](/dissertation-chapter-3-statistical-plan-help/) for how to build this section, and the [power analysis and sample size guide](/power-analysis-sample-size-assignment-help/) for the sample-size step.
+A Chapter 3 that only says "the data will be analysed using SPSS" is not an analysis plan: name the test for each hypothesis. Power analysis combines four numbers: your alpha level (conventionally .05), your target power (conventionally .80), the effect size you expect, and the sample size that results. Committees generally expect it to be calculated before data collection, not after. See the [Chapter 3 statistical analysis plan guide](/dissertation-chapter-3-statistical-plan-help/) for how to build this section, and the [power analysis and sample size guide](/power-analysis-sample-size-assignment-help/) for the sample-size step. The [SPSS sample size calculator](/spss-sample-size-calculator/) gives you a first estimate in your browser.
 
 ## Step 2: Run and Report Your Results (Chapter 4)
 
