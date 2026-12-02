@@ -1,7 +1,7 @@
 ---
 title: "Thesis Statistics"
 description: "What statistics a thesis needs, how to choose the right test, and how to plan, run and report the analysis in SPSS from Chapter 3 to Chapter 5."
-h1: "Thesis Statistics: Choose the Right Test, Run It in SPSS, and Report It"
+h1: "Thesis Statistics"
 headerImage: "/spss-dissertation-thesis-statistics-help.webp"
 section: "core"
 pillar: true
