@@ -18,7 +18,7 @@ draft: false
 
 ANOVA (analysis of variance) compares the means of a continuous outcome across groups. **One-way ANOVA** compares three or more independent groups on a single categorical variable: for example, exam scores across three teaching methods, or job satisfaction across four departments. **Two-way (factorial) ANOVA** adds a second categorical variable and tests whether the two variables *interact*. [SPSSassignment.help](/) supports students with exactly this, every day.
 
-If you're only comparing two groups, use the [independent samples t-test](/independent-samples-t-test-assignment-help/) instead. A one-way ANOVA with two groups gives the same conclusion, just less directly.
+If you're only comparing two groups, use the independent samples t-test instead. A one-way ANOVA with two groups gives the same conclusion, just less directly.
 
 ## Which ANOVA Do You Need?
 
@@ -26,10 +26,10 @@ If you're only comparing two groups, use the [independent samples t-test](/indep
 |---|---|
 | One categorical variable with three or more independent groups | One-way ANOVA |
 | Two categorical variables, and you want to test their combined (interaction) effect | Two-way (factorial) ANOVA |
-| The same people measured at three or more time points or conditions | [Repeated measures ANOVA](/repeated-measures-anova-assignment-help/) |
-| A group comparison where you need to control for a continuous covariate | [ANCOVA](/ancova-assignment-help/) |
-| Several related outcome variables at once | [MANOVA](/manova-assignment-help/) |
-| Data that seriously violates normality or equal variances | [Kruskal-Wallis H test](/kruskal-wallis-test-assignment-help/) |
+| The same people measured at three or more time points or conditions | Repeated measures ANOVA |
+| A group comparison where you need to control for a continuous covariate | ANCOVA |
+| Several related outcome variables at once | MANOVA |
+| Data that seriously violates normality or equal variances | Kruskal-Wallis H test |
 
 See the full [SPSS statistical test guide](/spss-statistical-tests-explained/) for the complete decision tree.
 
@@ -100,4 +100,4 @@ Two-way ANOVA tests the effect of two independent categorical variables on one c
 
 One-way ANOVA tests one independent variable's effect on one outcome. Two-way ANOVA tests *two* independent variables at once, plus whether they interact. Running separate one-way ANOVAs for each factor instead of a single two-way ANOVA loses the interaction entirely, and a real interaction effect is often the most interesting finding in a factorial design.
 
-Not sure which ANOVA your design needs, or want the analysis run and written up? [Get SPSS assignment help](/get-started/) and send us your data and research question.
+Not sure which ANOVA your design needs, or want the analysis run and written up? Send us your data and research question below.
