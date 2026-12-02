@@ -8,7 +8,6 @@ pillar: false
 pathway: "Software Comparisons and Career Context"
 priority: "low"
 bridgesTo:
-  - "undergraduate-spss-assignment-help"
   - "spss-data-analysis-help"
 publishOrder: 76
 draft: false
@@ -24,6 +23,6 @@ SPSS is built specifically for the inferential side: every major test comes with
 
 ## When It's Time to Move From Excel to SPSS
 
-If your assignment asks for anything beyond means, frequencies, and a chart, an independent samples t-test, a correlation with a reported p-value, any kind of regression, Excel is the wrong tool even if it's technically possible to force it to produce a number. The risk isn't just extra effort; it's a manual formula error that looks plausible but is quietly wrong, with no assumption diagnostics to catch it. See the full [undergraduate SPSS assignment help](/undergraduate-spss-assignment-help/) guide if you're making this transition for the first time, or the [SPSS data analysis help](/spss-data-analysis-help/) guide for full-dataset projects.
+If your assignment asks for anything beyond means, frequencies, and a chart, an independent samples t-test, a correlation with a reported p-value, any kind of regression, Excel is the wrong tool even if it's technically possible to force it to produce a number. The risk isn't just extra effort; it's a manual formula error that looks plausible but is quietly wrong, with no assumption diagnostics to catch it. See the [SPSS data analysis help](/spss-data-analysis-help/) guide for full-dataset projects.
 
 Ready to move your analysis from Excel to SPSS? [Get SPSS assignment help](/get-started/).

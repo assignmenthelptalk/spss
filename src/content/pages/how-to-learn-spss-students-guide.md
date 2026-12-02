@@ -9,7 +9,6 @@ pathway: "Learning and Skill-Building Context"
 priority: "low"
 bridgesTo:
   - "spss-exam-help"
-  - "undergraduate-spss-assignment-help"
 publishOrder: 77
 draft: false
 ---
