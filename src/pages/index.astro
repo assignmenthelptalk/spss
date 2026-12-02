@@ -4,25 +4,33 @@ import Layout from '../layouts/Layout.astro';
 const testFamilies = [
   {
     name: 'Parametric Tests',
-    desc: 'T-tests, one-way and factorial ANOVA, repeated measures, ANCOVA, MANOVA, MANCOVA.',
+    desc: [
+      'T-tests, one-way and ',
+      { text: 'two-way ANOVA', href: '/two-way-anova-assignment-help/' },
+      ', repeated measures, ANCOVA, MANOVA, MANCOVA.',
+    ],
   },
   {
     name: 'Correlation & Regression',
-    desc: 'Pearson correlation, simple/multiple/hierarchical regression, logistic regression, moderation and mediation.',
+    desc: ['Pearson correlation, simple/multiple/hierarchical regression, logistic regression, moderation and mediation.'],
   },
   {
     name: 'Non-Parametric Tests',
-    desc: 'Mann-Whitney U, Wilcoxon, Kruskal-Wallis, Friedman, chi-square, Spearman’s rho, McNemar’s test.',
+    desc: ['Mann-Whitney U, Wilcoxon, Kruskal-Wallis, Friedman, chi-square, Spearman’s rho, McNemar’s test.'],
   },
   {
     name: 'Multivariate & Advanced',
-    desc: 'Factor analysis, PCA, reliability analysis, cluster analysis, SEM/Amos, survival analysis, power analysis.',
+    desc: [
+      'Factor analysis, PCA, ',
+      { text: 'Cronbach’s alpha reliability analysis', href: '/reliability-analysis-cronbachs-alpha-assignment-help/' },
+      ', cluster analysis, SEM/Amos, survival analysis, power analysis.',
+    ],
   },
 ];
 
 const serviceFormats = [
-  { name: 'Homework Help', href: '/spss-homework-help/' },
-  { name: 'Coursework Help', href: '/spss-coursework-help/' },
+  { name: 'Homework Help' },
+  { name: 'Coursework Help' },
   { name: 'Project / Report Help' },
   { name: 'Exam Help' },
   { name: 'Dissertation & Thesis Chapters' },
@@ -156,7 +164,7 @@ const faqSchema = {
         {testFamilies.map((family) => (
           <div class="rounded-lg border border-slate-200 bg-white p-6">
             <h3 class="font-semibold text-slate-900">{family.name}</h3>
-            <p class="mt-2 text-sm text-slate-600">{family.desc}</p>
+            <p class="mt-2 text-sm text-slate-600">{family.desc.map((part) => typeof part === 'string' ? part : <a href={part.href} class="text-blue-600 hover:underline">{part.text}</a>)}</p>
           </div>
         ))}
       </div>
