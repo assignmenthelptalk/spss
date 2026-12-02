@@ -33,7 +33,7 @@ Studies analysing standardised assessment data, often needing to control for pri
 ## The Tests Education Assignments Use Most
 
 - **ANCOVA**, for comparing group outcomes while controlling for a covariate like prior achievement. See [ANCOVA Assignment Help](/ancova-assignment-help/)
-- **One-way and two-way ANOVA**, for comparing outcomes across classrooms, schools, or teaching methods. See [One-Way ANOVA Assignment Help](/one-way-anova-assignment-help/)
+- **One-way and two-way ANOVA**, for comparing outcomes across classrooms, schools, or teaching methods. See [ANOVA Assignment Help](/anova-assignment-help/)
 - **Regression**, for identifying which factors (attendance, engagement, socioeconomic variables) predict a given educational outcome. See [Multiple Linear Regression Assignment Help](/multiple-linear-regression-assignment-help/)
 
 ## Why Covariate Control Matters So Much in Education Research

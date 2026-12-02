@@ -32,7 +32,7 @@ An extremely common project type across all psychology subfields: developing a n
 
 ## The Tests Psychology Assignments Use Most
 
-- The **ANOVA family**, especially repeated measures designs. See [One-Way ANOVA Assignment Help](/one-way-anova-assignment-help/) for the foundational version
+- The **ANOVA family**, especially repeated measures designs. See [ANOVA Assignment Help](/anova-assignment-help/) for the foundational version
 - **Factor analysis**, for scale development
 - **Reliability analysis**, paired directly with factor analysis in scale work
 - **Mediation and moderation analysis**, common in social and personality psychology for testing psychological mechanisms
