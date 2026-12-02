@@ -9,7 +9,7 @@ pathway: "Dissertation and Research Chapters"
 priority: "medium"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
   - "power-analysis-sample-size-assignment-help"
 publishOrder: 51
 draft: false
@@ -56,4 +56,4 @@ If your study uses a survey or scale, Chapter 3 needs to address its psychometri
 - No stated plan for handling assumption violations if they occur
 - Instrument validity/reliability not addressed at all
 
-Once your plan is approved and data is collected, the next stage is reporting what actually happened. See the full [Chapter 4 results guide](/dissertation-chapter-4-results-help/) for that transition, or the broader [SPSS dissertation and thesis statistics help](/spss-dissertation-thesis-statistics-help/) overview for how all three chapters fit together.
+Once your plan is approved and data is collected, the next stage is reporting what actually happened. See the full [Chapter 4 results guide](/dissertation-chapter-4-results-help/) for that transition, or the broader [thesis statistics](/thesis-statistics/) overview for how all three chapters fit together.

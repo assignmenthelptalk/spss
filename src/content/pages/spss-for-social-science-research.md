@@ -42,7 +42,7 @@ When you're working with a public dataset built from a complex survey design (st
 
 ## Before You Run Anything: Does Your Study Need Ethics Approval?
 
-Social science research involving human participants, even anonymous survey data, routinely requires IRB or ethics board approval before data collection begins. Secondary analysis of already-public, de-identified datasets often has lighter requirements, but confirm this with your department rather than assuming. See the full [SPSS dissertation and thesis statistics help](/spss-dissertation-thesis-statistics-help/) guide for how the analysis plan fits into your proposal.
+Social science research involving human participants, even anonymous survey data, routinely requires IRB or ethics board approval before data collection begins. Secondary analysis of already-public, de-identified datasets often has lighter requirements, but confirm this with your department rather than assuming. See the full [thesis statistics](/thesis-statistics/) guide for how the analysis plan fits into your proposal.
 
 ## Frequently Asked Questions About SPSS for Social Science Research
 

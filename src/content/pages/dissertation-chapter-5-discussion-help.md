@@ -8,7 +8,7 @@ pillar: false
 pathway: "Dissertation and Research Chapters"
 priority: "high"
 bridgesTo:
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
   - "dissertation-chapter-4-results-help"
 publishOrder: 22
 draft: false
@@ -59,6 +59,6 @@ A non-significant finding is still a finding worth discussing. What does it sugg
 
 ### Chapter 5 vs Chapter 4: Where Reporting Ends and Interpretation Begins
 
-[Chapter 4](/dissertation-chapter-4-results-help/) reports; Chapter 5 interprets, the same boundary, viewed from the other side. See the full [dissertation and thesis statistics guide](/spss-dissertation-thesis-statistics-help/) for how Chapter 3, 4, and 5 fit together as one connected sequence.
+[Chapter 4](/dissertation-chapter-4-results-help/) reports; Chapter 5 interprets, the same boundary, viewed from the other side. See the full [thesis statistics](/thesis-statistics/) guide for how Chapter 3, 4, and 5 fit together as one connected sequence.
 
 Need your Chapter 5 written or checked for this boundary? [Get SPSS assignment help](/get-started/).

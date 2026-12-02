@@ -9,7 +9,7 @@ pathway: "Subject-Domain Applications"
 priority: "high"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
 publishOrder: 24
 draft: false
 ---
@@ -45,7 +45,7 @@ A DNP scholarly project is applied practice-improvement work (did this specific 
 
 ### Ethics Approval and Patient Data
 
-Nursing and healthcare research involving patient data routinely requires IRB approval and, in practice settings, may also need institutional or hospital research committee sign-off. We don't handle ethics applications, but if you're still planning your study, this belongs early in your process. See the full [dissertation and thesis statistics guide](/spss-dissertation-thesis-statistics-help/) for how the analysis plan fits into your proposal.
+Nursing and healthcare research involving patient data routinely requires IRB approval and, in practice settings, may also need institutional or hospital research committee sign-off. We don't handle ethics applications, but if you're still planning your study, this belongs early in your process. See the full [thesis statistics](/thesis-statistics/) guide for how the analysis plan fits into your proposal.
 
 ## Frequently Asked Questions About SPSS for Nursing and Healthcare Research
 

@@ -8,7 +8,7 @@ pillar: false
 pathway: "Multivariate and Advanced Analysis"
 priority: "high"
 bridgesTo:
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
   - "spss-statistical-tests-explained"
 publishOrder: 19
 draft: false
@@ -61,6 +61,6 @@ Each test's own page on this site covers the small/medium/large benchmarks for i
 
 ### What to Report If Your Recruited Sample Is Smaller Than Your Target
 
-Recruitment shortfalls are common. The honest response is to disclose your achieved power (or the minimum detectable effect size) given the actual sample you collected, not to hide the shortfall. This belongs in your limitations section when you write up [Chapter 5](/spss-dissertation-thesis-statistics-help/).
+Recruitment shortfalls are common. The honest response is to disclose your achieved power (or the minimum detectable effect size) given the actual sample you collected, not to hide the shortfall. This belongs in your limitations section when you write up your [thesis statistics](/thesis-statistics/).
 
 Need your sample size justified for a proposal, or the whole dissertation statistics package handled? [Get SPSS assignment help](/get-started/).

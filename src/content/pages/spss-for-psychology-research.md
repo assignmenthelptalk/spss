@@ -9,7 +9,7 @@ pathway: "Subject-Domain Applications"
 priority: "high"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
 publishOrder: 23
 draft: false
 ---

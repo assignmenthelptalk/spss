@@ -8,7 +8,7 @@ pillar: false
 pathway: "Academic Milestone Context"
 priority: "medium"
 bridgesTo:
-  - "phd-dissertation-spss-help"
+  - "spss-dissertation-help"
   - "dissertation-chapter-5-discussion-help"
 publishOrder: 79
 draft: false
@@ -33,6 +33,6 @@ If an assumption was violated and you addressed it (switched tests, applied a co
 
 ## Handling Questions About Sample Size and Power
 
-If your achieved sample matched your a priori target, this is a short, confident answer. If it fell short, have your achieved power (or minimum detectable effect size) ready, calculated from your actual sample rather than avoided. See the full [Chapter 5 discussion guide](/dissertation-chapter-5-discussion-help/) for how this same content should already appear in your limitations section, and [PhD dissertation SPSS help](/phd-dissertation-spss-help/) for the broader statistical rigor doctoral committees expect.
+If your achieved sample matched your a priori target, this is a short, confident answer. If it fell short, have your achieved power (or minimum detectable effect size) ready, calculated from your actual sample rather than avoided. See the full [Chapter 5 discussion guide](/dissertation-chapter-5-discussion-help/) for how this same content should already appear in your limitations section, and [SPSS dissertation help](/spss-dissertation-help/) for the broader statistical rigor doctoral committees expect.
 
 Want help building your statistical-methods summary before your defence? [Get SPSS assignment help](/get-started/).

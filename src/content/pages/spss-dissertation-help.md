@@ -1,14 +1,14 @@
 ---
-title: "PhD Dissertation SPSS Help"
-description: "Get SPSS help for PhD dissertation statistics — advanced methods, committee and IRB rigor, and defence-ready statistical justification."
-h1: "PhD Dissertation SPSS Help — Advanced Statistics for Doctoral Research"
+title: "SPSS Dissertation Help"
+description: "Get SPSS dissertation help for doctoral research — advanced methods, committee and IRB rigor, and defence-ready statistical justification."
+h1: "SPSS Dissertation Help — Advanced Statistics for Doctoral Research"
 headerImage: "/phd-dissertation-spss-help.webp"
 section: "core"
 pillar: false
 pathway: "Academic-Level Pathways"
 priority: "high"
 bridgesTo:
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
   - "structural-equation-modelling-amos-assignment-help"
   - "multilevel-hierarchical-linear-modelling-assignment-help"
 publishOrder: 55
@@ -19,7 +19,7 @@ draft: false
 
 A PhD dissertation is expected to make an original contribution to the field, and the statistical work has to support that claim under real scrutiny: from your committee during the proposal and defence, and often from an Institutional Review Board (IRB) before data collection even begins. That combination pushes PhD statistics toward more advanced methods than a master's thesis typically requires, and toward a level of methodological justification where "this is the test my software offered" is never an acceptable answer. [SPSSassignment.help](/) supports students with exactly this, every day.
 
-For the shared three-chapter structure (plan, results, discussion) this work follows, see the full [SPSS dissertation and thesis statistics help](/spss-dissertation-thesis-statistics-help/) guide.
+For the shared three-chapter structure (plan, results, discussion) this work follows, see the full [thesis statistics](/thesis-statistics/) guide.
 
 ## Advanced Methods Common in PhD Dissertations
 

@@ -9,7 +9,7 @@ pathway: "SPSS Software Mechanics"
 priority: "low"
 bridgesTo:
   - "spss-data-analysis-help"
-  - "phd-dissertation-spss-help"
+  - "spss-dissertation-help"
 publishOrder: 68
 draft: false
 ---
@@ -36,6 +36,6 @@ A handful of commands cover most student and dissertation work:
 
 You can run a single command by placing your cursor in it and clicking the **Run** (play) button or pressing Ctrl+R, or run the entire script from top to bottom. Running selectively is useful while you're building and checking a script piece by piece; running the whole file is what makes your analysis reproducible, since anyone (including you, months later) can rerun the exact same steps and get the exact same output.
 
-For dissertation and thesis work in particular, keeping a saved syntax file alongside your data is a strong, defensible habit: it documents precisely what you ran, which matters if a committee member asks you to justify a specific step. See the full [SPSS data analysis help](/spss-data-analysis-help/) guide for how syntax fits into a broader analysis workflow, or [PhD dissertation SPSS help](/phd-dissertation-spss-help/) for where reproducibility matters most.
+For dissertation and thesis work in particular, keeping a saved syntax file alongside your data is a strong, defensible habit: it documents precisely what you ran, which matters if a committee member asks you to justify a specific step. See the full [SPSS data analysis help](/spss-data-analysis-help/) guide for how syntax fits into a broader analysis workflow, or [SPSS dissertation help](/spss-dissertation-help/) for where reproducibility matters most.
 
 Want your analysis built with a reusable syntax file? [Get SPSS assignment help](/get-started/).
