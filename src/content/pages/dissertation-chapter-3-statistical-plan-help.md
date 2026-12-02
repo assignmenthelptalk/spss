@@ -56,4 +56,4 @@ If your study uses a survey or scale, Chapter 3 needs to address its psychometri
 - No stated plan for handling assumption violations if they occur
 - Instrument validity/reliability not addressed at all
 
-Once your plan is approved and data is collected, the next stage is reporting what actually happened. See the full [Chapter 4 results guide](/dissertation-chapter-4-results-help/) for that transition, or the broader [thesis statistics](/thesis-statistics/) overview for how all three chapters fit together.
+Once your plan is approved and data is collected, the next stage is reporting what actually happened. See the full [Chapter 4 results guide](/dissertation-chapter-4-results-help/) for that transition, or the broader [thesis statistics](/thesis-statistics/) overview for how all three chapters fit together. If this is a doctoral dissertation, where the analysis plan is often presented at a proposal defence, see [SPSS dissertation help](/spss-dissertation-help/).

@@ -61,4 +61,6 @@ A non-significant finding is still a finding worth discussing. What does it sugg
 
 [Chapter 4](/dissertation-chapter-4-results-help/) reports; Chapter 5 interprets, the same boundary, viewed from the other side. See the full [thesis statistics](/thesis-statistics/) guide for how Chapter 3, 4, and 5 fit together as one connected sequence.
 
+For a doctoral dissertation, where this chapter is also defended in front of a committee, see [SPSS dissertation help](/spss-dissertation-help/).
+
 Need your Chapter 5 written or checked for this boundary? [Get SPSS assignment help](/get-started/).

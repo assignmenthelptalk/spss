@@ -33,7 +33,7 @@ Most students treat sample size as a number to guess. It isn't. It's a direct fu
 
 ## A Priori vs Post-Hoc Power Analysis: Why Timing Matters
 
-Most dissertation committees expect **a priori power analysis** (calculated *before* data collection) in your Chapter 3 proposal, to justify your target sample size. **Post-hoc power analysis**, calculated after the fact using your observed effect size, is viewed by most methodologists as circular reasoning: it tells you little you couldn't already see from your *p*-value, and it's a weak defense if your results turn out non-significant.
+Most dissertation committees expect **a priori power analysis** (calculated *before* data collection) in your Chapter 3 proposal, to justify your target sample size. **Post-hoc power analysis**, calculated after the fact using your observed effect size, is viewed by most methodologists as circular reasoning: it tells you little you couldn't already see from your *p*-value, and it's a weak defense if your results turn out non-significant. Doctoral committees expect the a priori justification to be fully documented; see [SPSS dissertation help](/spss-dissertation-help/) for what they look for at that level.
 
 ## How to Run a Power Analysis (G*Power, Step by Step)
 
