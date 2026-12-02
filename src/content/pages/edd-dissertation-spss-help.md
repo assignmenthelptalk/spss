@@ -8,7 +8,7 @@ pillar: false
 pathway: "Academic-Level Pathways"
 priority: "medium"
 bridgesTo:
-  - "one-way-anova-assignment-help"
+  - "anova-assignment-help"
   - "ancova-assignment-help"
 publishOrder: 57
 draft: false
@@ -23,7 +23,7 @@ A Doctor of Education (EdD) dissertation is applied and practitioner-focused, di
 EdD dissertations tend to cluster around a recognisable set of designs and tests:
 
 - **Program-evaluation designs**, comparing outcomes before and after a new curriculum, intervention, or policy is introduced
-- **Quasi-experimental classroom or school comparisons**, since true random assignment is rarely possible in real educational settings. See the full [one-way ANOVA guide](/one-way-anova-assignment-help/) for group-comparison designs, or [ANCOVA](/ancova-assignment-help/) when a covariate like prior achievement needs to be controlled for
+- **Quasi-experimental classroom or school comparisons**, since true random assignment is rarely possible in real educational settings. See the full [ANOVA assignment help](/anova-assignment-help/) guide for group-comparison designs, or [ANCOVA](/ancova-assignment-help/) when a covariate like prior achievement needs to be controlled for
 - **Regression**, for identifying which factors (attendance, engagement, socioeconomic variables) predict a given educational outcome
 - Occasionally repeated measures designs, tracking the same cohort's outcomes across multiple time points within a program
 

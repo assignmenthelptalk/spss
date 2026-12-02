@@ -9,7 +9,7 @@ pathway: "Non-Parametric Tests"
 priority: "medium"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "one-way-anova-assignment-help"
+  - "anova-assignment-help"
 publishOrder: 39
 draft: false
 ---

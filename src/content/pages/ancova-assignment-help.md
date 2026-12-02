@@ -9,7 +9,7 @@ pathway: "Parametric Tests: T-Tests and ANOVA Family"
 priority: "medium"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "one-way-anova-assignment-help"
+  - "anova-assignment-help"
 publishOrder: 32
 draft: false
 ---

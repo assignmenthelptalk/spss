@@ -3,6 +3,10 @@
     { "source": "/phd-dissertation-spss-help", "destination": "/spss-dissertation-help/", "permanent": true },
     { "source": "/phd-dissertation-spss-help/", "destination": "/spss-dissertation-help/", "permanent": true },
     { "source": "/spss-dissertation-thesis-statistics-help", "destination": "/thesis-statistics/", "permanent": true },
-    { "source": "/spss-dissertation-thesis-statistics-help/", "destination": "/thesis-statistics/", "permanent": true }
+    { "source": "/spss-dissertation-thesis-statistics-help/", "destination": "/thesis-statistics/", "permanent": true },
+    { "source": "/one-way-anova-assignment-help", "destination": "/anova-assignment-help/", "permanent": true },
+    { "source": "/one-way-anova-assignment-help/", "destination": "/anova-assignment-help/", "permanent": true },
+    { "source": "/two-way-anova-assignment-help", "destination": "/anova-assignment-help/", "permanent": true },
+    { "source": "/two-way-anova-assignment-help/", "destination": "/anova-assignment-help/", "permanent": true }
   ]
 }
