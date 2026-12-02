@@ -1,7 +1,7 @@
 ---
 title: "SPSS Coursework Help"
 description: "Get help with multi-part SPSS coursework — several tests, a written interpretation component, and a rubric to satisfy."
-h1: "SPSS Coursework Help — Multi-Part Statistics Assignment Support"
+h1: "SPSS Coursework Help — Multi-Part Statistics Coursework Support"
 headerImage: "/spss-coursework-help.webp"
 section: "core"
 pillar: false
@@ -16,9 +16,9 @@ draft: false
 
 ## What Counts as SPSS Coursework?
 
-SPSS coursework sits between a single homework problem and a full data-analysis project: a graded assignment combining several tests, usually on a dataset your instructor provides, with a written interpretation component marked against a rubric. Where [homework help](/spss-homework-help/) is one test answered quickly, coursework is several tests woven into one coherent piece of written work. [SPSSassignment.help](/) supports students with exactly this, every day.
+SPSS coursework sits between a short problem set and a full data-analysis project: a graded piece of work combining several tests, usually on a dataset your instructor provides, with a written interpretation component marked against a rubric. Where [SPSS homework help](/spss-homework-help/) covers one test answered quickly, coursework is several tests woven into one coherent piece of written work. [SPSSassignment.help](/) supports students with exactly this, every day.
 
-## What a Typical SPSS Coursework Assignment Looks Like
+## What Typical SPSS Coursework Looks Like
 
 - Multiple related tests applied to the same dataset (e.g. descriptive statistics, a group comparison, and a correlation)
 - Assumption checks reported for each test, not just the results
@@ -27,14 +27,14 @@ SPSS coursework sits between a single homework problem and a full data-analysis 
 
 Because coursework is graded against a rubric, marks are frequently lost on formatting and interpretation as often as on getting the statistics wrong. Missing an assumption check, or reporting a result without the full APA sentence, can cost marks even when the underlying test was run correctly.
 
-## Why Coursework Needs More Structure Than Homework
+## Why SPSS Coursework Needs More Structure
 
-A single homework problem can be answered in isolation. Coursework can't: each test needs to connect back to the assignment's overall research question or brief, and the write-up needs to read as one coherent piece of analysis rather than a stack of disconnected outputs. Building a short analysis plan before running anything, even an informal one, is what keeps a multi-part coursework assignment from turning into a checklist of unrelated results.
+A single-test problem can be answered in isolation. Coursework can't: each test needs to connect back to the coursework's overall research question or brief, and the write-up needs to read as one coherent piece of analysis rather than a stack of disconnected outputs. Building a short analysis plan before running anything, even an informal one, is what keeps multi-part coursework from turning into a checklist of unrelated results.
 
-## Getting Coursework Marked Against a Rubric Right
+## Getting SPSS Coursework Marked Against a Rubric Right
 
 If your coursework brief includes a marking rubric, read it before you start rather than after you finish: it usually tells you exactly which elements (assumption checks, effect sizes, APA formatting, interpretation depth) are being scored, and in what proportion. See the full [reporting SPSS output in APA format guide](/reporting-spss-output-apa-format/) for the formatting rules most coursework rubrics expect.
 
 When the task is a longer report built on your own data, see [project and report help](/spss-project-report-help/).
 
-Not sure which tests your coursework assignment needs, or want it run and written up against your rubric? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get SPSS assignment help](/get-started/) directly.
+Not sure which tests your coursework needs, or want it run and written up against your rubric? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get SPSS coursework help](/get-started/) directly.
