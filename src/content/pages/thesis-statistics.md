@@ -18,7 +18,7 @@ draft: false
 
 For a quantitative thesis, the statistics are the analysis that answers your research questions, written up as evidence. That usually means three layers: descriptive statistics that summarise your sample (means, standard deviations, frequencies), an inferential test for each research question or hypothesis (a t-test, ANOVA, correlation, regression or chi-square, depending on the question), and the effect sizes and confidence intervals that show how large and how certain each result is. A qualitative thesis needs little or none of this, and a mixed-methods thesis needs it for the quantitative strand only. [SPSSassignment.help](/) supports students with exactly this, every day.
 
-"Thesis" and "dissertation" mean different things in different countries (in the US a thesis is usually the master's project and the dissertation is the doctoral one; in the UK it is often the reverse), but the statistics are the same, so this guide covers both.
+"Thesis" and "dissertation" mean different things in different countries (in the US a thesis is usually the master's project and the dissertation is the doctoral one; in the UK it is often the reverse), but the statistics are the same, so this guide covers both. If you are writing a doctoral dissertation, [SPSS dissertation help](/spss-dissertation-help/) covers the advanced methods and committee expectations that go beyond this guide.
 
 ## How to Choose the Right Test for Your Thesis
 
