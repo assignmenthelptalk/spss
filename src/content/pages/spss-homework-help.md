@@ -9,7 +9,6 @@ pathway: "Service Format"
 priority: "low"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "undergraduate-spss-assignment-help"
 publishOrder: 62
 draft: false
 ---

@@ -35,6 +35,6 @@ A single homework problem can be answered in isolation. Coursework can't: each t
 
 If your coursework brief includes a marking rubric, read it before you start rather than after you finish: it usually tells you exactly which elements (assumption checks, effect sizes, APA formatting, interpretation depth) are being scored, and in what proportion. See the full [reporting SPSS output in APA format guide](/reporting-spss-output-apa-format/) for the formatting rules most coursework rubrics expect.
 
-Coursework is most often set at undergraduate level. See [SPSS assignment help for undergraduates](/undergraduate-spss-assignment-help/) for what that level usually involves, and [project and report help](/spss-project-report-help/) when the task is a longer report built on your own data.
+When the task is a longer report built on your own data, see [project and report help](/spss-project-report-help/).
 
 Not sure which tests your coursework assignment needs, or want it run and written up against your rubric? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get SPSS assignment help](/get-started/) directly.
