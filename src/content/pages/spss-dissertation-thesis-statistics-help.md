@@ -68,9 +68,9 @@ Power analysis before data collection depends on four interlocking numbers: your
 
 The statistical bar shifts by degree type:
 
-- **Master's theses** typically stay within single-test or moderate-complexity designs.
-- **PhD dissertations** more often require multivariate methods (SEM, multilevel modelling, complex mediation) and defence-ready justification for every choice.
-- **DNP scholarly projects** are practice-improvement focused: pre/post intervention comparisons, quality-improvement metrics, usually paired t-tests or chi-square rather than advanced multivariate work.
-- **EdD dissertations** lean toward applied, practitioner-focused designs: program evaluation and quasi-experimental classroom or school comparisons.
+- **[Master's theses](/masters-thesis-spss-help/)** typically stay within single-test or moderate-complexity designs.
+- **[PhD dissertations](/phd-dissertation-spss-help/)** more often require multivariate methods (SEM, multilevel modelling, complex mediation) and defence-ready justification for every choice.
+- **[DNP scholarly projects](/dnp-project-spss-help/)** are practice-improvement focused: pre/post intervention comparisons, quality-improvement metrics, usually paired t-tests or chi-square rather than advanced multivariate work.
+- **[EdD dissertations](/edd-dissertation-spss-help/)** lean toward applied, practitioner-focused designs: program evaluation and quasi-experimental classroom or school comparisons.
 
 Whichever chapter or degree stage you're at, see the full [SPSS statistical test guide](/spss-statistical-tests-explained/) to confirm which test your research question actually calls for before you run anything.

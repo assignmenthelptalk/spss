@@ -70,4 +70,8 @@ The deliverable isn't raw SPSS output. It's a report you can use. That means:
 - Charts and figures where they clarify a finding: bar charts for group comparisons, scatterplots for relationships, boxplots for distribution checks
 - A plain-language summary alongside the statistics, so the report is usable by readers who don't run SPSS themselves
 
+## SPSS Data Analysis Help by Subject Area
+
+The analysis plan changes with your field. [Business and management](/spss-for-business-management-research/) projects usually centre on employee and customer survey data, [education research](/spss-for-education-research/) on classroom comparisons and programme evaluation, and [social science](/spss-for-social-science-research/) work on large survey datasets and secondary data. Each guide covers the tests and reporting conventions that field expects.
+
 If your project is specifically a dissertation or thesis chapter rather than a standalone report, see the full [SPSS dissertation and thesis statistics help](/spss-dissertation-thesis-statistics-help/) guide for the chapter-specific structure committees expect.
