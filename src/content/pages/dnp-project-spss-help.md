@@ -33,6 +33,6 @@ Advanced multivariate methods (SEM, multilevel modelling) are uncommon in DNP wo
 
 ## DNP vs PhD: Practice Change vs Original Research
 
-A PhD dissertation in nursing or a related field is typically expected to generate new theoretical knowledge, often requiring more advanced statistical methods to support that claim. See [PhD dissertation SPSS help](/phd-dissertation-spss-help/) for that tier. A DNP project instead demonstrates that you can identify a practice problem, implement an evidence-based change, and evaluate its effect using appropriate, but not necessarily advanced, statistics. Choosing a simpler, well-justified test that matches your practice-improvement design is the right call here, not a limitation.
+A PhD dissertation in nursing or a related field is typically expected to generate new theoretical knowledge, often requiring more advanced statistical methods to support that claim. See [SPSS dissertation help](/spss-dissertation-help/) for that tier. A DNP project instead demonstrates that you can identify a practice problem, implement an evidence-based change, and evaluate its effect using appropriate, but not necessarily advanced, statistics. Choosing a simpler, well-justified test that matches your practice-improvement design is the right call here, not a limitation.
 
 Not sure which test fits your project's outcome data? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with your DNP project statistics.

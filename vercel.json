@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/phd-dissertation-spss-help", "destination": "/spss-dissertation-help/", "permanent": true },
+    { "source": "/phd-dissertation-spss-help/", "destination": "/spss-dissertation-help/", "permanent": true },
+    { "source": "/spss-dissertation-thesis-statistics-help", "destination": "/thesis-statistics/", "permanent": true },
+    { "source": "/spss-dissertation-thesis-statistics-help/", "destination": "/thesis-statistics/", "permanent": true }
+  ]
+}

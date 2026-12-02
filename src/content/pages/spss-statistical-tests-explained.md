@@ -9,7 +9,7 @@ pathway: "Test Library Hub"
 priority: "high"
 contextualBorderQuestion: "Do you already know which test you need, or do you need help identifying the right one for your data?"
 bridgesTo:
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
 publishOrder: 2
 draft: false
 ---

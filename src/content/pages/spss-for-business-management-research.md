@@ -9,7 +9,7 @@ pathway: "Subject-Domain Applications"
 priority: "medium"
 bridgesTo:
   - "spss-statistical-tests-explained"
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
 publishOrder: 58
 draft: false
 ---
@@ -43,7 +43,7 @@ A business dissertation rarely stops at one analysis. A typical structure runs d
 
 ## Before You Run Anything: Does Your Study Need Ethics Approval?
 
-Business research involving employees, customers, or other human participants routinely requires ethics board approval before data collection begins, particularly in university-affiliated MBA and DBA programmes. We don't handle ethics applications, but if you're still planning your study, this belongs early in your process. See the full [dissertation and thesis statistics guide](/spss-dissertation-thesis-statistics-help/) for how the analysis plan fits into your proposal.
+Business research involving employees, customers, or other human participants routinely requires ethics board approval before data collection begins, particularly in university-affiliated MBA and DBA programmes. We don't handle ethics applications, but if you're still planning your study, this belongs early in your process. See the full [thesis statistics](/thesis-statistics/) guide for how the analysis plan fits into your proposal.
 
 ## Frequently Asked Questions About SPSS for Business Research
 

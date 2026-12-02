@@ -8,7 +8,7 @@ pillar: false
 pathway: "Dissertation and Research Chapters"
 priority: "high"
 bridgesTo:
-  - "spss-dissertation-thesis-statistics-help"
+  - "thesis-statistics"
   - "dissertation-chapter-5-discussion-help"
   - "spss-statistical-tests-explained"
 publishOrder: 21
@@ -59,6 +59,6 @@ APA tables use horizontal rules only: no vertical lines. Each table gets a numbe
 
 ### Chapter 4 vs Chapter 5: Where Reporting Ends and Interpretation Begins
 
-Chapter 4 reports; [Chapter 5](/dissertation-chapter-5-discussion-help/) interprets. No new statistics should ever appear in Chapter 5, every number a reader sees there should already be familiar from this chapter. See the full [dissertation and thesis statistics guide](/spss-dissertation-thesis-statistics-help/) for how Chapter 3, 4, and 5 fit together.
+Chapter 4 reports; [Chapter 5](/dissertation-chapter-5-discussion-help/) interprets. No new statistics should ever appear in Chapter 5, every number a reader sees there should already be familiar from this chapter. See the full [thesis statistics](/thesis-statistics/) guide for how Chapter 3, 4, and 5 fit together.
 
 Need your Chapter 4 written, checked, or restructured? [Get SPSS assignment help](/get-started/).

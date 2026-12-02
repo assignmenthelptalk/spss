@@ -29,7 +29,7 @@ This is the same underlying workflow as [SPSS data analysis help](/spss-data-ana
 
 ## Project and Report Help vs Dissertation Chapters
 
-If your deliverable is specifically a dissertation or thesis chapter, the structure, depth, and committee expectations differ meaningfully from a standalone project report. See the full [SPSS dissertation and thesis statistics help](/spss-dissertation-thesis-statistics-help/) guide if that's your actual situation; this page covers projects and reports built outside that formal structure.
+If your deliverable is specifically a dissertation or thesis chapter, the structure, depth, and committee expectations differ meaningfully from a standalone project report. See the full [thesis statistics](/thesis-statistics/) guide if that's your actual situation; this page covers projects and reports built outside that formal structure.
 
 ## From Raw Data to a Finished Report
 
