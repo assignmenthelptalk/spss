@@ -14,6 +14,7 @@ const pages = defineCollection({
     title: z.string(),
     description: z.string().max(160),
     h1: z.string(),
+    titleSuffix: z.boolean().default(true), // false = <title> is exactly `title`, no " | brand" appended
     headerImage: z.string().optional(), // path under /public, e.g. "/one-way-anova.webp"
 
     // Topical map placement

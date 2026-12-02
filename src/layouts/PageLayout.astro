@@ -7,12 +7,13 @@ interface Props {
   h1: string;
   pathway?: string;
   headerImage?: string;
+  titleSuffix?: boolean;
 }
 
-const { title, description, h1, pathway, headerImage } = Astro.props;
+const { title, description, h1, pathway, headerImage, titleSuffix = true } = Astro.props;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} titleSuffix={titleSuffix}>
   <article class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
     {pathway && (
       <p class="text-sm font-semibold uppercase tracking-wide text-blue-600">

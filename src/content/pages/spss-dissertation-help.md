@@ -1,5 +1,6 @@
 ---
 title: "SPSS Dissertation Help"
+titleSuffix: false
 description: "Get SPSS dissertation help for doctoral research — advanced methods, committee and IRB rigor, and defence-ready statistical justification."
 h1: "SPSS Dissertation Help"
 headerImage: "/phd-dissertation-spss-help.webp"
