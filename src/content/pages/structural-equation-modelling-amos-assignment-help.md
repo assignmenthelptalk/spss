@@ -54,3 +54,5 @@ If fit is poor, **Modification Indices** suggest specific parameters (e.g. addit
 EFA is exploratory: it discovers a plausible factor structure from your data with no pre-specified model. CFA is confirmatory: it tests whether a specific, theory-driven factor structure fits your data, and full SEM extends that further to test structural relationships *between* latent constructs. A common (and defensible) sequence is EFA on one sample to discover a structure, then CFA on an independent sample to confirm it. Running CFA on the same data used to derive the structure in EFA overstates how well the model actually fits.
 
 Not sure whether your project needs EFA, CFA, or full SEM? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Guide: [can SPSS do structural equation modelling?](/spss-guides/structural-equation-modelling-in-spss/)

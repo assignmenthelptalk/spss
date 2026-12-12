@@ -52,3 +52,5 @@ If your outcome is simply whether an event occurred (yes/no), without a meaningf
 Kaplan-Meier estimates and compares survival curves, typically across a small number of groups. It's largely descriptive and visual, with the log-rank test as its main statistical comparison. Cox regression models the effect of one or more continuous or categorical predictors on the hazard of the event simultaneously, producing hazard ratios that quantify each predictor's effect while controlling for the others. Many survival analyses use both: Kaplan-Meier to visualise and compare group survival, Cox regression to formally model multiple predictors at once.
 
 Not sure which one your data needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Guides: [Cox regression in SPSS](/spss-guides/cox-regression-in-spss/) and [Cox regression vs Kaplan-Meier](/spss-guides/cox-regression-vs-kaplan-meier/).

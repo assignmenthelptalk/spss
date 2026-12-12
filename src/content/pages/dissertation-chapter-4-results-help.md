@@ -64,3 +64,5 @@ Chapter 4 reports; [Chapter 5](/dissertation-chapter-5-discussion-help/) interpr
 Doctoral results chapters often have to report advanced methods such as SEM or multilevel models. See [SPSS dissertation help](/spss-dissertation-help/) for that level.
 
 Need your Chapter 4 written, checked, or restructured? [Get SPSS assignment help](/get-started/).
+
+Writing the descriptive statistics section yourself? See [how to write Chapter 4: presenting descriptive statistics](/spss-guides/how-to-write-chapter-4-descriptive-statistics/).

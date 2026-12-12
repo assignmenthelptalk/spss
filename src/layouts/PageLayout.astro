@@ -7,13 +7,21 @@ interface Props {
   h1: string;
   pathway?: string;
   headerImage?: string;
+  breadcrumb?: { href: string; label: string };
 }
 
-const { title, description, h1, pathway, headerImage } = Astro.props;
+const { title, description, h1, pathway, headerImage, breadcrumb } = Astro.props;
 ---
 
 <Layout title={title} description={description}>
   <article class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+    {breadcrumb && (
+      <nav aria-label="Breadcrumb" class="mb-4 text-sm text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-1">»</span>
+        <a href={breadcrumb.href} class="hover:text-blue-600">{breadcrumb.label}</a>
+      </nav>
+    )}
     {pathway && (
       <p class="text-sm font-semibold uppercase tracking-wide text-blue-600">
         {pathway}

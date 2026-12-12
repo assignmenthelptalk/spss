@@ -64,3 +64,5 @@ If PCA doesn't quite fit your goal, one of these related multivariate techniques
 - [Discriminant Analysis](/discriminant-analysis-assignment-help/): predicting group membership from continuous predictors
 
 Not sure which one your project needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Guide: [how to run principal component analysis in SPSS](/spss-guides/how-to-run-pca-in-spss/).

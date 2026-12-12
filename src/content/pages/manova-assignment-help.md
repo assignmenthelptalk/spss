@@ -59,3 +59,5 @@ If MANOVA doesn't quite fit your design, one of these related multivariate techn
 - [Principal Component Analysis (PCA)](/principal-component-analysis-pca-assignment-help/): reducing multiple correlated dependent variables into fewer components first
 
 Not sure which one your design needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Guide: [how to report Box's M test in APA](/spss-guides/how-to-report-box-m-test-apa/).

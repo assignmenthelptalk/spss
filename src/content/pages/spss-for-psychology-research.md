@@ -62,3 +62,5 @@ Start with factor analysis to establish which items group into which factors, th
 Yes, especially in clinical and health psychology, but this page and this site focus specifically on the quantitative SPSS side of psychology research.
 
 Not sure which test your psychology study actually needs? Send us your research question and data type, and we will confirm the right test before any analysis starts.
+
+New to the software? Read [what SPSS is used for in psychology](/spss-guides/what-is-spss-used-for-in-psychology/).

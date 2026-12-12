@@ -61,6 +61,6 @@ Each test's own page on this site covers the small/medium/large benchmarks for i
 
 ### What to Report If Your Recruited Sample Is Smaller Than Your Target
 
-Recruitment shortfalls are common. The honest response is to disclose your achieved power (or the minimum detectable effect size) given the actual sample you collected, not to hide the shortfall. This belongs in your limitations section when you write up your [thesis statistics](/thesis-statistics/).
+Recruitment shortfalls are common. The honest response is to disclose your achieved power (or the minimum detectable effect size) given the actual sample you collected, not to hide the shortfall. This belongs in your limitations section when you write up your [thesis statistics](/thesis-statistics/). How you recruit matters as much as how many you recruit: the [sampling methods guide](/sampling-methods-sample-size/) explains how sampling and sample size fit together.
 
 Need your sample size justified for a proposal, or the whole dissertation statistics package handled? [Get SPSS assignment help](/get-started/).
