@@ -62,3 +62,5 @@ If Mann-Whitney doesn't quite fit your design, one of these related non-parametr
 - [Spearman's Rank Correlation](/spearmans-rank-correlation-assignment-help/): for testing a relationship between two ordinal or non-normal variables, rather than a group difference
 
 Not sure which one your data needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Step-by-step guides: [how to run a Mann-Whitney U test in SPSS](/spss-guides/how-to-run-mann-whitney-u-test-in-spss/) and [how to report it in APA](/spss-guides/how-to-report-mann-whitney-u-test-apa/).

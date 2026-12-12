@@ -66,3 +66,5 @@ If collinearity is a problem, the usual fixes are to drop or combine the overlap
 This page covers the standard, simultaneous-entry model. If your research design calls for entering predictors in a specific, theory-driven order, to test how much variance each *block* adds, you need hierarchical regression instead. Not sure which fits your assignment? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/).
 
 Need this run for your assignment or dissertation chapter? [Get SPSS assignment help](/get-started/).
+
+Guide: [how to interpret collinearity diagnostics in SPSS](/spss-guides/collinearity-diagnostics-in-spss/).

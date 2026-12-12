@@ -14,8 +14,11 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const { title, description, h1, pathway, headerImage } = entry.data;
+const breadcrumb = entry.id.startsWith('spss-guides/')
+  ? { href: '/spss-guides/', label: 'SPSS Guides' }
+  : undefined;
 ---
 
-<PageLayout title={title} description={description} h1={h1} pathway={pathway} headerImage={headerImage}>
+<PageLayout title={title} description={description} h1={h1} pathway={pathway} headerImage={headerImage} breadcrumb={breadcrumb}>
   <Content />
 </PageLayout>

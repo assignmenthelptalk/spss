@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+
+const guides = (await getCollection('pages', ({ id, data }) => id.startsWith('spss-guides/') && !data.draft))
+  .sort((a, b) => (a.data.publishOrder ?? 0) - (b.data.publishOrder ?? 0));
+---
+
+<PageLayout
+  title="SPSS Guides: Tutorials, Test Selection and APA Reporting"
+  description="Short SPSS guides: how to run tests step by step, choose the right test, and report results in APA format."
+  h1="SPSS Guides"
+>
+  <p>Short guides to running, choosing and reporting statistical tests in SPSS.</p>
+  <ul>
+    {guides.map((guide) => (
+      <li>
+        <a href={`/${guide.id}/`}>{guide.data.h1}</a>
+      </li>
+    ))}
+  </ul>
+</PageLayout>

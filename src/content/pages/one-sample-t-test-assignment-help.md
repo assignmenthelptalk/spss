@@ -49,3 +49,5 @@ SPSS produces two tables: **One-Sample Statistics** (mean, SD, and *n*) and **On
 The one-sample t-test compares your sample against a fixed, external number, not against another group in your dataset. The independent samples t-test compares two *different* groups of people. Using a one-sample test when you actually have two groups to compare (or vice versa) produces a technically valid-looking result that answers the wrong question.
 
 Not sure which one your assignment needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Guide: [how to run a one-sample t-test in SPSS](/spss-guides/how-to-run-one-sample-t-test-in-spss/).

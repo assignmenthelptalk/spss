@@ -55,3 +55,5 @@ If your data is ordinal, or badly violates the normality/outlier assumptions abo
 A correlation does not mean causation: a strong *r* only shows association, never that one variable causes the other.
 
 Need this run and reported for your assignment? [Get SPSS assignment help](/get-started/).
+
+Guide: [how to report a Pearson correlation in APA](/spss-guides/how-to-report-pearson-correlation-apa/).

@@ -92,3 +92,5 @@ If your research question sounds like...
 - *"What predicts who ends up in each category?"* → logistic regression or discriminant analysis.
 
 Still not sure? Tell us your research question and data type when you [get SPSS assignment help](/get-started/), and we'll confirm the right test before any analysis starts.
+
+For a quick lookup, use the guide to [which SPSS test to use](/spss-guides/which-spss-test-to-use/), or see [non-parametric tests in SPSS](/spss-guides/non-parametric-tests-in-spss/).

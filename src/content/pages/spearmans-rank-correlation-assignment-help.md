@@ -57,3 +57,5 @@ Spearman's rho isn't the only non-parametric option. These related tests cover g
 - [McNemar's Test](/mcnemars-test-assignment-help/): for paired binary or categorical data
 
 Not sure which one your data needs? See the full [SPSS statistical test guide](/spss-statistical-tests-explained/), or [get help](/get-started/) with this specific assignment.
+
+Guide: [how to run Spearman correlation in SPSS](/spss-guides/how-to-run-spearman-correlation-in-spss/).

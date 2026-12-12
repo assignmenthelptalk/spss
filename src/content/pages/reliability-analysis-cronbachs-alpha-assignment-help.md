@@ -55,3 +55,5 @@ Check the **Corrected Item-Total Correlation** column: values below roughly .30 
 Reliability (consistency) is necessary but not sufficient for validity (measuring the right construct). [Factor analysis](/factor-analysis-efa-assignment-help/) is what actually establishes whether your items form one coherent construct or several. In most scale-validation workflows, factor analysis runs *before* reliability analysis, not after.
 
 Need this run and reported for your assignment? [Get SPSS assignment help](/get-started/).
+
+Guide: [Cronbach's alpha in SPSS, how to run and interpret it](/spss-guides/cronbachs-alpha-in-spss/).
