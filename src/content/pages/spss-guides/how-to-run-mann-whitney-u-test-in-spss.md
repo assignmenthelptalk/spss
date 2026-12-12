@@ -2,6 +2,7 @@
 title: "How to Run a Mann-Whitney U Test in SPSS (Step by Step)"
 description: "Run a Mann-Whitney U test in SPSS step by step: set up the data, choose the menu path, read the output, and check the assumptions."
 h1: "How to Run a Mann-Whitney U Test in SPSS"
+headerImage: "/how-to-run-mann-whitney-u-test-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

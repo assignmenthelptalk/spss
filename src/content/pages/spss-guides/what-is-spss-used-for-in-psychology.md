@@ -2,6 +2,7 @@
 title: "What Is SPSS Used for in Psychology? Uses and Examples"
 description: "What SPSS is, what psychology students and researchers use it for, which tests it runs, and how it fits into a dissertation or lab report."
 h1: "What Is SPSS Used for in Psychology?"
+headerImage: "/what-is-spss-used-for-in-psychology.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

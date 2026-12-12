@@ -2,6 +2,7 @@
 title: "How to Report Box's M Test in APA (With Example)"
 description: "How to find, interpret and report Box's M test in SPSS for MANOVA, with the APA format, the usual significance level, and what to do if it fails."
 h1: "How to Report Box's M Test in APA"
+headerImage: "/how-to-report-box-m-test-apa.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

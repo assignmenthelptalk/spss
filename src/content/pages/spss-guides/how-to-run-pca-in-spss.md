@@ -2,6 +2,7 @@
 title: "How to Run Principal Component Analysis (PCA) in SPSS"
 description: "Step-by-step principal component analysis in SPSS: menu path, KMO and Bartlett's test, choosing components, rotation, and reading the output."
 h1: "How to Run Principal Component Analysis (PCA) in SPSS"
+headerImage: "/how-to-run-pca-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

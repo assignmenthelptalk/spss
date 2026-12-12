@@ -2,6 +2,7 @@
 title: "Cronbach's Alpha in SPSS: How to Run and Interpret It"
 description: "Run Cronbach's alpha in SPSS, read the item-total output, understand standardized items, and save a scale score. Includes interpretation guide values."
 h1: "Cronbach's Alpha in SPSS: How to Run and Interpret It"
+headerImage: "/cronbachs-alpha-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

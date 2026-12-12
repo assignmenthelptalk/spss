@@ -2,6 +2,7 @@
 title: "How to Write Chapter 4: Presenting Descriptive Statistics"
 description: "How to write the descriptive statistics part of dissertation Chapter 4: what to report, how to run it in SPSS, a table format, and a model paragraph."
 h1: "How to Write Chapter 4: Presenting Descriptive Statistics"
+headerImage: "/how-to-write-chapter-4-descriptive-statistics.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

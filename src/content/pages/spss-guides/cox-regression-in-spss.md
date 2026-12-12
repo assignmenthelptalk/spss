@@ -2,6 +2,7 @@
 title: "Cox Regression in SPSS: Steps, Assumptions and Output"
 description: "How to run Cox proportional hazards regression in SPSS, check the proportional hazards assumption, and read the hazard ratio output."
 h1: "Cox Regression in SPSS"
+headerImage: "/cox-regression-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

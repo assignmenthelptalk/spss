@@ -2,6 +2,7 @@
 title: "Which SPSS Test Should You Use? A Simple Decision Guide"
 description: "Pick the right SPSS test from three questions: what are you comparing, how many groups, and is your data normal? Includes a lookup table."
 h1: "Which SPSS Test Should You Use?"
+headerImage: "/which-spss-test-to-use.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

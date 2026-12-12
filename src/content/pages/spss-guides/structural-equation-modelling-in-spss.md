@@ -2,6 +2,7 @@
 title: "Can SPSS Do Structural Equation Modelling? SPSS vs AMOS"
 description: "SPSS Statistics cannot run structural equation modelling on its own. Learn what Amos adds, what SPSS can do instead, and the other software options."
 h1: "Can SPSS Do Structural Equation Modelling?"
+headerImage: "/structural-equation-modelling-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

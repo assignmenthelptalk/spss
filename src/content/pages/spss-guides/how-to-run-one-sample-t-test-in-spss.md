@@ -2,6 +2,7 @@
 title: "How to Run a One-Sample t-Test in SPSS (Step by Step)"
 description: "Run a one-sample t-test in SPSS: when to use it, setting the test value, reading the output, checking assumptions, and reporting in APA."
 h1: "How to Run a One-Sample t-Test in SPSS"
+headerImage: "/how-to-run-one-sample-t-test-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

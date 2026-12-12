@@ -2,6 +2,7 @@
 title: "How to Report a Mann-Whitney U Test in APA (With Examples)"
 description: "The APA format for reporting a Mann-Whitney U test: what to include, the order of the statistics, how to calculate r, and model sentences to copy."
 h1: "How to Report a Mann-Whitney U Test in APA"
+headerImage: "/how-to-report-mann-whitney-u-test-apa.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

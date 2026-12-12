@@ -2,6 +2,7 @@
 title: "How to Interpret Collinearity Diagnostics in SPSS (VIF)"
 description: "How to request and interpret collinearity diagnostics in SPSS regression: tolerance, VIF, condition index and variance proportions, with cut-offs."
 h1: "How to Interpret Collinearity Diagnostics in SPSS"
+headerImage: "/collinearity-diagnostics-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

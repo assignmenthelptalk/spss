@@ -2,6 +2,7 @@
 title: "How to Run Spearman Correlation in SPSS (Step by Step)"
 description: "Run Spearman's rank correlation in SPSS: when to use it, the menu path, how to read rho and the p value, and how to report the result."
 h1: "How to Run Spearman Correlation in SPSS"
+headerImage: "/how-to-run-spearman-correlation-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

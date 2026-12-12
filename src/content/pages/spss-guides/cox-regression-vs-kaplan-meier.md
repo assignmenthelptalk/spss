@@ -2,6 +2,7 @@
 title: "Cox Regression vs Kaplan-Meier: Which Should You Use?"
 description: "Cox regression or Kaplan-Meier? What each method answers, how they differ in SPSS, and when to use one, the other, or both."
 h1: "Cox Regression vs Kaplan-Meier"
+headerImage: "/cox-regression-vs-kaplan-meier.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

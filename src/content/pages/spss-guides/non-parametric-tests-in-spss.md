@@ -2,6 +2,7 @@
 title: "Non-Parametric Tests in SPSS: Which One to Use"
 description: "Which non-parametric test to use in SPSS, when to choose one over a parametric test, and where to find each in the menus."
 h1: "Non-Parametric Tests in SPSS"
+headerImage: "/non-parametric-tests-in-spss.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"

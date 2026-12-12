@@ -2,6 +2,7 @@
 title: "How to Report a Pearson Correlation in APA (With Examples)"
 description: "The APA format for reporting a Pearson correlation: r, degrees of freedom, p value, direction and strength, with examples and a correlation table."
 h1: "How to Report a Pearson Correlation in APA"
+headerImage: "/how-to-report-pearson-correlation-apa.webp"
 section: "outer"
 pillar: false
 pathway: "SPSS Guides"
